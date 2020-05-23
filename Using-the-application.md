@@ -1,5 +1,6 @@
 # Input
-Statements to be executed are entered in the left pane, labelled "Input".
+
+Statements to be executed are entered in the left-hand pane, labelled "Input".
 
 Ctrl+Z undoes input actions, Ctrl+Y redoes them.
 
@@ -10,6 +11,8 @@ The Insert menu helps with quickly inserting constants, dates, operators, functi
 # Execution
 
 To execute the statements, press Ctrl+Enter, or click the Execute button on the menu bar.
+
+The right-hand pane labelled "Output" will be cleared, and the results of all the statements in the input pane will be displayed in order. Each result row includes the statement that was executed in the left-hand column, and the result in the right-hand column.
 
 # Files
 
