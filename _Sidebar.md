@@ -19,5 +19,6 @@
 - Reference
   - [Operators reference](./Operators-reference)
   - [Functions reference](./Functions-reference)
+  - [Constants reference](./Constants-reference)
   - [Units reference](./Units-reference)
   - [Features reference](./Features-reference)
