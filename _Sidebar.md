@@ -20,3 +20,4 @@
   - [Operators reference](./Operators-reference)
   - [Functions reference](./Functions-reference)
   - [Units reference](./Units-reference)
+  - [Features reference](./Features-reference)
