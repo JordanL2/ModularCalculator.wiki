@@ -2,5 +2,19 @@
   - [Using the application](./Using-the-application)
   - [Options](./Options)
 - Language
+  - [Statement structure](./Statement-structure)
+  - Types
+    - [Numbers](./Numbers)
+    - [Booleans](./Booleans)
+    - [Strings](./Strings)
+    - [Date and time](./Date-and-time)
+    - [Units](./Units)
+  - Operations
+    - [](./)
+    - [](./)
+  - [Inner Expressions](./)
+  - [State](./)
+  - [Arrays](./)
+  - [User-defined functions](./)
 
 - Reference
