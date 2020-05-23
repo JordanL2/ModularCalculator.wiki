@@ -10,11 +10,11 @@
     - [Date and time](./Date-and-time)
     - [Units](./Units)
   - Operations
-    - [](./)
-    - [](./)
-  - [Inner Expressions](./)
-  - [State](./)
-  - [Arrays](./)
-  - [User-defined functions](./)
+    - [Operators](./Operators)
+    - [Functions](./Functions)
+  - [Inner Expressions](./Inner-Expressions)
+  - [State](./State)
+  - [Arrays](./Arrays)
+  - [User-defined functions](./User-defined-functions)
 
 - Reference
