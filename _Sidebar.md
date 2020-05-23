@@ -16,5 +16,7 @@
   - [State](./State)
   - [Arrays](./Arrays)
   - [User-defined functions](./User-defined-functions)
-
 - Reference
+  - [Operators reference](./Operators-reference)
+  - [Functions reference](./Functions-reference)
+  - [Units reference](./Units-reference)
