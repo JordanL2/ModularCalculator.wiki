@@ -10,7 +10,7 @@ a_23 = 123
 _12b = 123
 ```
 
-Variables can be referred to in other parts of the statement where they're assigned, as long as the part of the statement where they're assigned is evaluated before the part where they're referred to. For example:
+Variables can be referenced in other parts of the statement where they're assigned, as long as the part of the statement where they're assigned is evaluated before the part where they're referenced. For example:
 
 ```
 # This evaluates to 18
