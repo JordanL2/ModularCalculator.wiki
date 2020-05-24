@@ -50,7 +50,15 @@ Examples:
 
 ### Other bases
 
-TODO
+Numbers of any base from 2 to 36 are possible, with the syntax: `<base>Z<number>`. The 'z' is case insensitive.
+
+Examples:
+
+```
+12z36
+36Z1Z
+-36Z1z.5
+```
 
 ## E notation
 
