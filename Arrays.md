@@ -18,5 +18,12 @@ The `step` keyword can be used to change the difference between each value in a 
 [2 .. 10 step 2]
 ```
 
+Ranges can be used multiple times in an array definition along with individual elements separated by commas, for example:
+
+```
+# This contains: 1, 2, 3, 4, 5, 9, 10, 12, 14, 16
+[1 .. 5, 9, 10 .. 16]
+```
+
 ## Usage with operations
 
