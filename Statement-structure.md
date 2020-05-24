@@ -2,13 +2,13 @@ By default, new lines terminate statements, unless there's an open inner express
 
 Examples:
 
-`1 + 2
+```1 + 2
 1 +
 2
 1 + (2
 * 3)
 round(1.234,
-2)`
+2)```
 
 Any amount of whitespace (spaces or tabs) are allowed in the statements.
 
@@ -18,6 +18,6 @@ Comments start with a #, anything after a # is treated as a comment until the en
 
 Examples:
 
-`# A comment here
+```# A comment here
 1 + # another here
-2 # and here`
+2 # and here```
