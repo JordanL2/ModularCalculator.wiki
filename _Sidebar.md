@@ -12,10 +12,10 @@
   - Operations
     - [Operators](./Operators)
     - [Functions](./Functions)
+    - [User-defined functions](./User-defined-functions)
   - [Inner Expressions](./Inner-Expressions)
   - [State](./State)
   - [Arrays](./Arrays)
-  - [User-defined functions](./User-defined-functions)
 - Reference
   - [Operators reference](./Operators-reference)
   - [Functions reference](./Functions-reference)
