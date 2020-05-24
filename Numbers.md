@@ -1,1 +1,40 @@
-TODO
+## Decimal
+
+Decimal numbers can have decimal points, and be negative.
+
+Examples:
+
+```
+123
+123.45
+-123
+```
+
+## Non-decimal
+
+Numbers in bases other than 10 are supported. All non-decimal numbers can also contain a decimal point and be prefixed with a `-` to make them negative. The `-` precedes the base-specific prefix.
+
+### Binary
+
+Binary numbers are prefixed with `0b`.
+
+Examples:
+
+```
+0b10101
+0b101.01
+-0b10101
+```
+
+### Octal
+
+Octal numbers are prefixed with `0o`.
+
+### Hexadecimal
+
+Hexadecimal numbers are prefixed with `0x.
+
+### Other bases
+
+## E notation
+
