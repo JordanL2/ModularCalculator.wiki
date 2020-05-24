@@ -9,12 +9,12 @@
     - [Strings](./Strings)
     - [Date and time](./Date-and-time)
     - [Units](./Units)
+    - [Arrays](./Arrays)
   - Operations
     - [Operators](./Operators)
     - [Functions](./Functions)
     - [User-defined functions](./User-defined-functions)
   - [State](./State)
-  - [Arrays](./Arrays)
 - Reference
   - [Operators reference](./Operators-reference)
   - [Functions reference](./Functions-reference)
