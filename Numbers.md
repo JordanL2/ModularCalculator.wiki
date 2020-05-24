@@ -32,7 +32,15 @@ Octal numbers are prefixed with `0o`.
 
 ### Hexadecimal
 
-Hexadecimal numbers are prefixed with `0x`.
+Hexadecimal numbers are prefixed with `0x`. Digits can be upper or lower case.
+
+Examples:
+
+```
+0x1F
+0x1f
+0xaF
+```
 
 ### Other bases
 
