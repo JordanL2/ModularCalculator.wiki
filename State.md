@@ -10,9 +10,13 @@ a_23 = 123
 _12b = 123
 ```
 
-Variables can be referenced in other parts of the statement where they're assigned, as long as the part of the statement where they're assigned is evaluated before the part where they're referenced. For example:
+The `=` assignment operator outputs the value being assigned to the variable. Variables can be referenced in other parts of the statement where they're assigned, as long as the part of the statement where they're assigned is evaluated before the part where they're referenced. For example:
 
 ```
 # This evaluates to 18
-(b=12) + (b / 2)
-``
+(b = 12) + (b / 2)
+```
+
+## Constants
+
+Constants are variables that have a built in value that can't be reassigned. They can be referenced the same way as variables.
