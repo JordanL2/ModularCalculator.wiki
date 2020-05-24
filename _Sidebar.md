@@ -13,7 +13,6 @@
     - [Operators](./Operators)
     - [Functions](./Functions)
     - [User-defined functions](./User-defined-functions)
-  - [Inner Expressions](./Inner-Expressions)
   - [State](./State)
   - [Arrays](./Arrays)
 - Reference
