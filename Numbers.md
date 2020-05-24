@@ -36,5 +36,15 @@ Hexadecimal numbers are prefixed with `0x.
 
 ### Other bases
 
+TODO
+
 ## E notation
 
+Scientific E notation numbers are supported.
+
+Examples:
+
+```
+1.234e12
+5.12E19
+```
