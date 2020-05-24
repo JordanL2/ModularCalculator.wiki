@@ -30,6 +30,12 @@ Examples:
 
 Octal numbers are prefixed with `0o`.
 
+Examples:
+
+```
+0o177
+```
+
 ### Hexadecimal
 
 Hexadecimal numbers are prefixed with `0x`. Digits can be upper or lower case.
