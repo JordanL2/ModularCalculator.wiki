@@ -32,7 +32,7 @@ Octal numbers are prefixed with `0o`.
 
 ### Hexadecimal
 
-Hexadecimal numbers are prefixed with `0x.
+Hexadecimal numbers are prefixed with `0x`.
 
 ### Other bases
 
