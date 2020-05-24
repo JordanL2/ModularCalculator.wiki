@@ -2,6 +2,8 @@
 
 Statements to be executed are entered in the left-hand pane, labelled "Input".
 
+Multiple statements can be entered. Enter / Return inserts a new line. See [Statement structure](../Statement-structure) for details on basic statement structure.
+
 Ctrl+Z undoes input actions, Ctrl+Y redoes them.
 
 ## Insert menu
