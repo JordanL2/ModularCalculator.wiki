@@ -1,5 +1,3 @@
-## Syntax
-
 Arrays are constructed with square brackets, with a list of values inside it, separated by commas. For example, this contains the values 1 to 5:
 
 ```
