@@ -22,25 +22,25 @@
 | --- | --- | --- | --- |
 |  |  |  |  |
 
-## TYPE
+## Numerical
 
 | Function name | Description | Input | Output |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
-## TYPE
+## Regular Expression
 
 | Function name | Description | Input | Output |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
-## TYPE
+## Statistics
 
 | Function name | Description | Input | Output |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
-## TYPE
+## String
 
 | Function name | Description | Input | Output |
 | --- | --- | --- | --- |
