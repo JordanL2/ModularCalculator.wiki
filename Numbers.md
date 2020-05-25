@@ -34,6 +34,8 @@ Examples:
 
 ```
 0o177
+0o23.77
+-0o12.007
 ```
 
 ### Hexadecimal
