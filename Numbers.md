@@ -50,7 +50,7 @@ Examples:
 
 ### Other bases
 
-Numbers of any base from 2 to 36 are possible, with the syntax: `<base>Z<number>`. The 'z' is case insensitive.
+Numbers of any base from 2 to 36 are possible, with the syntax: `<base>Z<number>`. The 'z' is case insensitive. Digits can be upper or lower case.
 
 Examples:
 
