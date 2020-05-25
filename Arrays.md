@@ -44,6 +44,16 @@ round([1.2, 4.7, 8.3])
 #   4 ^ 2
 # Outputs: [4, 9, 16]
 [2, 3, 4] ^ 2
+
+# The first input to element is required to be an array,
+# the second input isn't. So, the first input will be the same
+# for each iteration, the second input will be iterated over.
+# This executes these operations:
+#    element([2, 4, 6, 8, 10], 1)
+#    element([2, 4, 6, 8, 10], 3)
+#    element([2, 4, 6, 8, 10], 5)
+# Outputs: [2, 6, 10]
+element([2, 4, 6, 8, 10], [1, 3, 5])
 ```
 
 If multiple inputs to the operation are arrays (for inputs not required to be arrays), then they must be the same length as each other, as each execution of the operation will step through all arrays simultaneously. Examples:
