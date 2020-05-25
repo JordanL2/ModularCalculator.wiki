@@ -25,3 +25,19 @@ Ranges can be used multiple times in an array definition along with individual e
 
 ## Usage with operations
 
+Some functions, for example statistical functions, take array type operands. In this case, using an array operand works like any other operand.
+
+```
+# This outputs 15
+sum([1, 2, 3, 4, 5])
+```
+
+However, if an operation doesn't require an operand to be an array type, and you provide an array, then the operation will be executed once for each element in the array, and the operation will output an array with all of the results. This works for all operations, including operators. For example:
+
+```
+# This outputs: [1, 5, 8]
+round([1.2, 4.7, 8.3])
+
+# This outputs: [4, 9, 16]
+[2, 3, 4] ^ 2
+```
