@@ -2,15 +2,12 @@ An operation usually require a certain type for each input, but it will try to i
 
 | Required | Provided | Result |
 | --- | --- | --- |
-| Number | Number |  |
-| Number | Boolean |  |
-| Number | String |  |
-| Boolean | Number |  |
-| Boolean | Boolean |  |
-| Boolean | String |  |
-| String | Number |  |
-| String | Boolean |  |
-| String | String |  |
-| Date | Number |  |
-| Date | Boolean |  |
-| Date | String |  |
+| Number | Boolean | True treated as a 1, False treated as a 0 |
+| Number | String | Interpreted as number if it matches the syntax of a number type |
+| Boolean | Number | Rejected |
+| Boolean | String | Rejected |
+| String | Number | Interpreted as a string, e.g. 123 becomes '123' |
+| String | Boolean | Interpreted as the string 'True' or 'False' |
+| Date | Number | Rejected |
+| Date | Boolean | Rejected |
+| Date | String | Interpreted as a date if the syntax is correct |
