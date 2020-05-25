@@ -1,3 +1,17 @@
-## Syntax
+## Two-operand operators
 
-Operators take one or more operands (inputs), which are placed next to the operand, usually one on each side. The order of the operands and their position relative to the operators usually matters. It's possible for an operator to take more than one operand, and for symbols to separate operands.
+Most operators take two operands (inputs). The syntax is:
+
+```
+<operand 1><operator symbol><operand 2>
+```
+
+Whitespace is permitted between the operands and operator. The operator symbol can be multiple characters. If it only contains letters, then there must be a non-word character immediately after the symbol. For example:
+
+```
+# This is fine
+(true)and(true)
+
+# This is not
+(true)andtrue
+```
