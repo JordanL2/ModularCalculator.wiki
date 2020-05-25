@@ -62,7 +62,7 @@ Examples:
 
 ## E notation
 
-Scientific E notation numbers are supported.
+Scientific E notation numbers are supported. E notation numbers must be base 10.
 
 Examples:
 
