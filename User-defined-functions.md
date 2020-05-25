@@ -16,6 +16,8 @@ PARAM1 / PARAM2 + PARAM3
 
 ### Input validation
 
+You may want to restrict the parameters to your function to particular types (e.g. number, boolean etc), or particular unit dimensions (e.g. time, mass etc). You will need to do this if your function takes an array as a parameter, otherwise your user-defined function will be executed once for each element in the array, passing in a single element at a time.
+
 To restrict the parameters for a user-defined function to particular types and unit dimensions, put this as the top line to the function, repeating for as many parameters as you have, separating each parameter definition by spaces:
 
 ```
