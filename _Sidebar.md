@@ -11,6 +11,7 @@
     - [Units](./Units)
     - [Arrays](./Arrays)
   - Operations
+    - [Type interpretation](./Type-interpretation)
     - [Operators](./Operators)
     - [Functions](./Functions)
     - [User-defined functions](./User-defined-functions)
