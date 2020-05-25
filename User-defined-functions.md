@@ -2,7 +2,7 @@ A user-defined function is a file containing statements. This can be executed wi
 
 ## Input
 
-When a user-defined function is executed, the parameters are injected into the calculator state as the variables PARAM1, PARAM2 etc.
+When a user-defined function is executed, the parameters are injected into the calculator state as the variables PARAM1, PARAM2 etc. The first parameter is called PARAM1.
 
 For easier testing of a function, the `||=` operator can be used to set a PARAM variable to a value if it does not already have a value. For example, if a user-defined function has three parameters, putting this at the top of the file lets you test the function while writing it by defaulting these parameters to some test values.
 
