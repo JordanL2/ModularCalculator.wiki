@@ -16,6 +16,7 @@
     - [User-defined functions](./User-defined-functions)
   - [State](./State)
 - Reference
+  - [Type reference](./Type-reference)
   - [Operators reference](./Operators-reference)
   - [Functions reference](./Functions-reference)
   - [Constants reference](./Constants-reference)
