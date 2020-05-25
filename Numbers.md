@@ -1,6 +1,6 @@
-## Decimal
+All numbers can have decimal points. All number types can also be negative, by prefixing the number with a `-`. The `-` always goes before any other prefix, such as base prefixes.
 
-Decimal numbers can have decimal points, and be negative.
+## Decimal
 
 Examples:
 
@@ -11,8 +11,6 @@ Examples:
 ```
 
 ## Non-decimal
-
-Numbers in bases other than 10 are supported. All non-decimal numbers can also contain a decimal point and be prefixed with a `-` to make them negative. The `-` precedes the base-specific prefix.
 
 ### Binary
 
@@ -70,5 +68,6 @@ Examples:
 
 ```
 1.234e12
-5.12E19
+1.234e-24
+-5.12E19
 ```
