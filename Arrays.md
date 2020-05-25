@@ -25,19 +25,37 @@ Ranges can be used multiple times in an array definition along with individual e
 
 ## Usage with operations
 
-Some functions, for example statistical functions, take array type operands. In this case, using an array operand works like any other operand.
+Some functions, for example statistical functions, take array type inputs. In this case, using an array input works like any other input.
 
 ```
 # This outputs 15
 sum([1, 2, 3, 4, 5])
 ```
 
-However, if an operation doesn't require an operand to be an array type, and you provide an array, then the operation will be executed once for each element in the array, and the operation will output an array with all of the results. This works for all operations, including operators. For example:
+However, if an operation doesn't require an input to be an array type, and you provide an array, then the operation will be executed once for each element in the array, and the operation will output an array with all of the results. Non-array inputs will be the same for each execution. This works for all operations, including operators. For example:
 
 ```
 # This outputs: [1, 5, 8]
 round([1.2, 4.7, 8.3])
 
-# This outputs: [4, 9, 16]
+# This executes these operations:
+#   2 ^ 2
+#   3 ^ 2
+#   4 ^ 2
+# Outputs: [4, 9, 16]
 [2, 3, 4] ^ 2
+```
+
+If multiple inputs to the operation are arrays (for inputs not required to be arrays), then they must be the same length as each other, as each execution of the operation will step through all arrays simultaneously. Examples:
+
+```
+# This executes these operations:
+#    1 * 4
+#    2 * 5
+#    3 * 6
+# Outputs [4, 10, 18]
+[1, 2, 3] * [4, 5, 6]
+
+# Throws error
+[1, 2, 3] * [4, 5]
 ```
