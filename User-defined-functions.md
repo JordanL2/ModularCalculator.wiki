@@ -30,20 +30,16 @@ The format for each parameter restriction is:
 
 The unit dimension validation is optional for each parameter, and can optionally have a power, which can be negative.
 
-Examples:
+Example, this function takes six parameters:
 
 1. number
 2. string
 3. boolean
+4. array of numbers
+5. number, with a mass unit
+6. number, with an area unit (distance squared)
 ```
-#INPUT number string boolean
-```
-
-1. array of numbers
-2. number, with a mass unit
-3. number, with an area unit
-```
-#INPUT array[number] number,mass number,distance^2
+#INPUT number string boolean array[number] number,mass number,distance^2
 ```
 
 ## Output
