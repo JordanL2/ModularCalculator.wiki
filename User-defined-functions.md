@@ -32,6 +32,8 @@ The format for each parameter restriction is:
 
 The unit dimension validation is optional for each parameter, and can optionally have a power, which can be negative.
 
+See [type reference](./Type-reference) for the list of types you can use.
+
 Example, this function takes six parameters:
 
 1. number
