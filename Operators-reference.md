@@ -41,12 +41,17 @@
 |  |  |  |  |
 
 ## String
+| Function name | Description | Input | Output |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+## Trigonometry
 
 | Function name | Description | Input | Output |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
-## TYPE
+## Units
 
 | Function name | Description | Input | Output |
 | --- | --- | --- | --- |
