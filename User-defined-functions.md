@@ -19,10 +19,16 @@ PARAM1 / PARAM2 + PARAM3
 To restrict the parameters for a user-defined function to particular types and unit dimensions, put this as the top line to the function, repeating for as many parameters as you have, separating each parameter definition by spaces:
 
 ```
-#INPUT <PARAM1 type>[,<PARAM1 unit dimension>] <PARAM2 type>[,<PARAM2 unit dimension>] ... <PARAM<n> type>[,<PARAM<n> unit dimension>]
+#INPUT <PARAM1 restriction> <PARAM2 restriction> ... <PARAM<n> restriction>
 ```
 
-The unit dimension validation is optional for each parameter.
+The format for each parameter restriction is:
+
+```
+<type>[,<unit dimension[^<power>]>]
+```
+
+The unit dimension validation is optional for each parameter, and can optionally have a power, which can be negative.
 
 Examples:
 
@@ -35,8 +41,9 @@ Examples:
 
 1. array of numbers
 2. number, with a mass unit
+3. number, with an area unit
 ```
-#INPUT array[number] number,mass
+#INPUT array[number] number,mass number,distance^2
 ```
 
 ## Output
