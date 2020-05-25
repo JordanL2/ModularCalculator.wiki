@@ -1,22 +1,22 @@
-## TYPE
+## Arrays
 
 | Function name | Description | Input | Output |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
-## TYPE
+## Assignment
 
 | Function name | Description | Input | Output |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
-## TYPE
+## Bases
 
 | Function name | Description | Input | Output |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
-## TYPE
+## Date
 
 | Function name | Description | Input | Output |
 | --- | --- | --- | --- |
