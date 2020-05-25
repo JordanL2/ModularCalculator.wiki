@@ -16,7 +16,28 @@ PARAM1 / PARAM2 + PARAM3
 
 ### Input validation
 
+To restrict the parameters for a user-defined function to particular types and unit dimensions, put this as the top line to the function, repeating for as many parameters as you have, separating each parameter definition by spaces:
 
+```
+#INPUT <PARAM1 type>[,<PARAM1 unit dimension>] <PARAM2 type>[,<PARAM2 unit dimension>] ... <PARAM<n> type>[,<PARAM<n> unit dimension>]
+```
+
+The unit dimension validation is optional for each parameter.
+
+Examples:
+
+1. number
+2. string
+3. boolean
+```
+#INPUT number string boolean
+```
+
+1. array of numbers
+2. number, with a mass unit
+```
+#INPUT array[number] number,mass
+```
 
 ## Output
 
