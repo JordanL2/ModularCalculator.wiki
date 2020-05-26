@@ -22,8 +22,8 @@
   - [Using arrays with operations](./Using-arrays-with-operations)
 - Reference
   - [Type reference](./Type-reference)
-  - [Operators reference](./Operators-reference)
-  - [Functions reference](./Functions-reference)
   - [Constants reference](./Constants-reference)
   - [Units reference](./Units-reference)
+  - [Operators reference](./Operators-reference)
+  - [Functions reference](./Functions-reference)
   - [Features reference](./Features-reference)
