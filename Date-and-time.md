@@ -1,6 +1,6 @@
-A date/time value is simply a string containing a specific format.
+A date/time value is simply a string containing a date/time in a specific format.
 
-There are four components to a date/time value:
+There are up to four components to a date/time value:
 
 | Component | Format | Usage | Example |
 | --- | --- | --- | --- |
