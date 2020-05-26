@@ -3,7 +3,7 @@
   - [Using the application](./Using-the-application)
   - [Options](./Options)
 - Language
-  - [Statement structure](./Statement-structure)
+  - [Statement syntax](./Statement-syntax)
   - Types
     - [Numbers](./Numbers)
     - [Booleans](./Booleans)
