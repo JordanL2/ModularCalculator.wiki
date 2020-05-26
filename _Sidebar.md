@@ -2,7 +2,7 @@
 - Interface
   - [Using the application](./Using-the-application)
   - [Options](./Options)
-- Language
+- Syntax
   - [Statement syntax](./Statement-syntax)
   - Types
     - [Numbers](./Numbers)
