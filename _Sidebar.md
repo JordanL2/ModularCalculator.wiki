@@ -12,11 +12,14 @@
     - [Units](./Units)
     - [Arrays](./Arrays)
   - Operations
-    - [Type interpretation](./Type-interpretation)
     - [Operators](./Operators)
     - [Functions](./Functions)
     - [User-defined functions](./User-defined-functions)
   - [State](./State)
+- Behaviour
+  - [Type interpretation](./Type-interpretation)
+  - [Unit conversion](./Unit-conversion)
+  - [Using arrays with operations](./Using-arrays-with-operations)
 - Reference
   - [Type reference](./Type-reference)
   - [Operators reference](./Operators-reference)
