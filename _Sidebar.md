@@ -1,4 +1,4 @@
-- [Overview](https://github.com/JordanL2/ModularCalculator/wiki)
+- [Overview](./)
 - Interface
   - [Using the application](./Using-the-application)
   - [Options](./Options)
