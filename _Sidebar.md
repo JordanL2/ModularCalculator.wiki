@@ -16,7 +16,7 @@
     - [Functions](./Functions)
     - [User-defined functions](./User-defined-functions)
   - [State](./State)
-- Behaviour
+- Functionality
   - [Type interpretation](./Type-interpretation)
   - [Unit conversion](./Unit-conversion)
   - [Using arrays with operations](./Using-arrays-with-operations)
