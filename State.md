@@ -1,5 +1,7 @@
 Values and the result of expressions can be assigned to variables using assignment operators.
 
+There is no variable scope. All variables are global.
+
 Variable names are case sensitive. They can contain any letter, underscores, and digits, although they cannot begin with a digit.
 
 Examples:
