@@ -2,12 +2,13 @@ Values and the result of expressions can be assigned to variables using assignme
 
 There is no variable scope. All variables are global.
 
-Variable names are case sensitive. They can contain any letter, underscores, and digits, although they cannot begin with a digit.
+Variable names are case sensitive. They can contain uppercase and lowercase letters, underscores, and digits, although they cannot begin with a digit.
 
 Examples:
 
 ```
 a = 123
+A = 123
 a_23 = 123
 _12b = 123
 ```
