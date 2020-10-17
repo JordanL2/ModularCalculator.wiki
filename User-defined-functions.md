@@ -38,6 +38,7 @@ The unit dimensions specification is a comma-separated list of unit dimensions, 
 <dimension>[^<power>][,<dimension>[^<power>]]
 ```
 
+See [units reference](./Units-reference) for a list of unit dimensions you can use.
 
 Example, this function takes six parameters:
 
