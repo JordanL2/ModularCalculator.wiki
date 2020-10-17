@@ -27,10 +27,16 @@ To restrict the parameters for a user-defined function to particular types and u
 The format for each parameter restriction is:
 
 ```
-<type>[,<unit dimension[^<power>]>]
+<type>[:<unit dimensions]>
 ```
 
-The unit dimension validation is optional for each parameter, and can optionally have a power, which can be negative.
+The unit dimensions is optional for each parameter. This is the format for unit dimensions:
+
+```
+<unit>[^<power>][,<unit>[^<power>]]
+```
+
+Each unit dimension has an optional power. You can specify multiple dimensions, comma separated.
 
 See [type reference](./Type-reference) for the list of types you can use.
 
@@ -41,9 +47,9 @@ Example, this function takes six parameters:
 3. boolean
 4. array of numbers
 5. number, with a mass unit
-6. number, with an area unit (distance squared)
+6. number, with an acceleration unit (distance over time squared)
 ```
-#INPUT number string boolean array[number] number,mass number,distance^2
+#INPUT number string boolean array[number] number:mass number:distance,time^2
 ```
 
 ## Output
