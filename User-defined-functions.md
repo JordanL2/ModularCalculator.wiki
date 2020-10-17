@@ -24,21 +24,20 @@ To restrict the parameters for a user-defined function to particular types and u
 #INPUT <PARAM1 restriction> <PARAM2 restriction> ... <PARAM<n> restriction>
 ```
 
-The format for each parameter restriction is:
+Each parameter restriction is a type, optionally followed by a colon and a unit dimensions specification.
 
 ```
 <type>[:<unit dimensions]>
 ```
 
-The unit dimensions is optional for each parameter. This is the format for unit dimensions:
-
-```
-<unit>[^<power>][,<unit>[^<power>]]
-```
-
-Each unit dimension has an optional power. You can specify multiple dimensions, comma separated.
-
 See [type reference](./Type-reference) for the list of types you can use.
+
+The unit dimensions specification is a comma-separated list of unit dimensions, each optionally with a power (which defaults to one).
+
+```
+<dimension>[^<power>][,<dimension>[^<power>]]
+```
+
 
 Example, this function takes six parameters:
 
