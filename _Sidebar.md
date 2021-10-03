@@ -1,7 +1,4 @@
 - [Overview](.)
-- Interface
-  - [Using the application](./Using-the-application)
-  - [Options](./Options)
 - Syntax
   - [Statement syntax](./Statement-syntax)
   - Types
