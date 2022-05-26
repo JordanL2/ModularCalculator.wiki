@@ -18,9 +18,4 @@
   - [Unit conversion](./Unit-conversion)
   - [Using arrays with operations](./Using-arrays-with-operations)
 - Reference
-  - [Constants reference](./Constants-reference)
-  - [Operators reference](./Operators-reference)
-  - [Features reference](./Features-reference)
-  - [Functions reference](./Functions-reference)
   - [Type reference](./Type-reference)
-  - [Units reference](./Units-reference)
