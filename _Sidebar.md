@@ -12,6 +12,7 @@
     - [Operators](./Operators)
     - [Functions](./Functions)
     - [User-defined functions](./User-defined-functions)
+    - [Inline functions](./Inline-functions)
   - [State](./State)
 - Functionality
   - [Type interpretation](./Type-interpretation)
