@@ -60,7 +60,7 @@ The final statement of the user-defined function is the function's output.
 
 To execute a user-defined function:
 1. Create a variable with the path to the user-defined function file as a string value.
-2. Execute the function by entering `@` followed by the variable, followed by brackets containing the parameters to the function.
+2. Execute the function by entering `@` followed by the variable name, followed by brackets containing the parameters to the function.
 
 Example:
 
