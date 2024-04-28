@@ -10,6 +10,17 @@ Examples:
 -123
 ```
 
+### Percentage
+
+Examples:
+
+```
+3%
+65.3%
+105.7%
+-15%
+```
+
 ## Non-decimal
 
 ### Binary
