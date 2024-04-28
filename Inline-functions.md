@@ -2,7 +2,7 @@ Inline functions are functions that can be declared within in your script. This 
 
 ## Declaration
 
-An inline function is defined using the curly braces: `{` and `}`. A reference to the function should be stored in a variable.
+An inline function is defined by entering statements between curly braces: `{` and `}`. A reference to the function should be stored in a variable.
 
 ### Input
 
