@@ -27,3 +27,8 @@ Arrays aren't limited to numbers and there is no restriction to one type. The fo
 ```
 [123, 'hello', True]
 ```
+
+Arrays can also contain arrays if you like, for example:
+```
+[ [1, 2, 3], [4, 5, 6], 7 ]
+```
