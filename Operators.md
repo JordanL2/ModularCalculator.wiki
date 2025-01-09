@@ -17,7 +17,8 @@ Whitespace is permitted between the operands and operator. The operator symbol c
 ```
 # This is fine
 (true)and(true)
-
+```
+```
 # This is not
 (true)andtrue
 ```
