@@ -8,6 +8,10 @@ Examples:
 
 ```
 'hello'
+```
+```
 'my name is \'Steve\''
+```
+```
 'hello \\ goodbye'
 ```
