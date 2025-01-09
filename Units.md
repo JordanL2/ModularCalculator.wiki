@@ -8,8 +8,14 @@ Examples:
 
 ```
 1 meter
+```
+```
 1 METRE
+```
+```
 23 metres
+```
+```
 23 m
 ```
 
