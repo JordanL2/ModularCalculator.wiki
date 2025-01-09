@@ -4,7 +4,13 @@ Examples:
 
 ```
 true
+```
+```
 True
+```
+```
 FALSE
+```
+```
 falSE
 ```
