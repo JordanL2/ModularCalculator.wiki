@@ -20,7 +20,7 @@ Ranges can be used multiple times in an array definition along with individual e
 
 ```
 # This contains: 1, 2, 3, 4, 5, 9, 10, 12, 14, 16
-[1 .. 5, 9, 10 .. 16]
+[1 .. 5, 9, 10 .. 16 step 2]
 ```
 
 Arrays aren't limited to numbers and there is no restriction to one type. The following is valid:
